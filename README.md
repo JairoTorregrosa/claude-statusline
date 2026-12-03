@@ -201,14 +201,6 @@ tee -a /tmp/statusline-payload.jsonl > /dev/null
 A captured example lives in
 [docs/sample-payload.json](docs/sample-payload.json).
 
-## Governance
-
-A pull request declares what produced it: the models, the harness, the
-tokens, the cost. Four lines, checked by the `AGM` workflow.
-[GOVERNANCE.md](GOVERNANCE.md) explains why that is the whole rule;
-[agm.json](agm.json) is the machine-readable form. Correctness is CI's
-job, review is Codex's, and the decision to merge is the maintainer's.
-
 ## Releases
 
 A push of a tag that matches `v*` builds the binaries for macOS and Linux,

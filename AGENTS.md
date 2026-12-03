@@ -90,29 +90,16 @@ instead of `python3`. The expected output is identical on all platforms.
 
 ## Task: contribute a change
 
-1. Describe the change in the pull-request body, then declare what
-   produced it. Four lines, from
-   `.github/PULL_REQUEST_TEMPLATE.md`:
-
-   - Model: every model that wrote part of this, comma-separated
-   - Harness: the tool they ran in, with a version when you have one
-   - Tokens: total for the session, rounded is fine
-   - Cost: USD; a flat-rate subscription with no metered spend is 0
-
-   Write them as a plain list. The gate ignores anything inside an HTML
-   comment or a fenced block, because an example is not a declaration.
-   Declare the numbers your harness actually reports. A number it does
-   not report is `unknown`. Never invent one — a fabricated cost is the
-   only way to fail this rule.
+1. Describe the change in the pull-request body.
 2. State an external assumption (payload shape, transcript schema,
    settings keys, git output) where you relied on one, and say how you
-   checked it. This is not a gate; it is the context a reviewer cannot
-   reconstruct from the diff.
+   checked it. It is the context a reviewer cannot reconstruct from the
+   diff.
 3. Keep the `Co-Authored-By` trailer on commits.
 4. Wait for the Codex review before you ask for a merge. Its findings
    are not checks and do not appear in `gh pr checks`.
-5. Never claim maintainer approval. A green `AGM` check is not approval,
-   and neither is a Codex review with no findings.
+5. Never claim maintainer approval. A Codex review with no findings is
+   not approval.
 
 ## Code Review Rules
 
@@ -165,9 +152,7 @@ that changes nothing the user sees. Do not report an input this project
 cannot receive.
 
 A defect a contributor has to construct on purpose to trigger is not a
-finding either. This repository's governance takes a contributor at
-their word; an input nobody writes by accident describes a lie, and a
-gate does not defend against those.
+finding either.
 
 One finding that costs a user a wrong number beats five that cost a
 reviewer their attention. When nothing meets that bar, say so and
